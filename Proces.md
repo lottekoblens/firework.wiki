@@ -36,11 +36,13 @@ Naar aanleiding van het feedback gesprek in week 3 heb ik besloten dat ik de rad
 
 Voor het eerste label heb ik uiteindelijk box-shadows gebruikt om de vorm van het vuurwerk te creëren. Dit was uiteindelijk makkelijker dan ik van tevoren dacht. Onderstaande code creëert de vorm van het label.
 
-``` box-shadow: -0.6em -0.5em red, -1em -1em red, -1.5em -1.5em red, -2em -2em red, -2.3em -2.3em red, 0em -0.5em yellow, 0.1em -1.1em yellow,
+``` css
+box-shadow: -0.6em -0.5em red, -1em -1em red, -1.5em -1.5em red, -2em -2em red, -2.3em -2.3em red, 0em -0.5em yellow, 0.1em -1.1em yellow,
     0.2em -1.7em yellow, 0.3em -2.3em yellow, 0.4em -2.9em yellow, 0.5em 0em red, 1.1em -0.2em red, 1.7em -0.5em red, 2.4em -0.8em red,
     3em -1.05em red, 0.5em 0.4em yellow, 0.8em 0.8em yellow, 1.3em 1.3em yellow, 1.8em 1.8em yellow, 2.2em 2.2em yellow, 0.1em 0.8em red,
     -0.2em 1.2em red, -0.3em 1.6em red, -0.5em 2.2em red, -0.7em 2.8em red, -0.5em 0.4em yellow, -1.1em 0.4em yellow, -1.5em 0.6em yellow,
-    -2em 0.8em yellow, -2.5em 1em yellow; ```
+    -2em 0.8em yellow, -2.5em 1em yellow; 
+```
 
 Omdat het maken van de vorm met box-shadows makkelijker was dan ik dacht, ben ik verder gaan kijken wat ik nog kon gaan toevoegen aan mijn vuurwerkshow. Ik kreeg het idee om te gaan kijken of er een font bestond die een soort van vormen heeft voor letters die lijken op vuurwerk. 
 
