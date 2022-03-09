@@ -83,4 +83,4 @@ Ik ben tevreden met het eindresultaat en ik heb veel nieuwe CSS-technieken gelee
 * CSS selectoren
 * Filter: blur()
 * Filter: hue()
-* @media (prefers-color-scheme: light)
+* @media (prefers-color-scheme)
