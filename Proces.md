@@ -70,3 +70,13 @@ Deze heb ik uiteindelijk gevonden en ben ik gaan gebruiken om nog een derde soor
 ## Oplevering
 
 De uiteindelijke vuurwerkshow is te bekijken via [hier](https://lottekoblens.github.io/firework/)
+
+Ik ben tevreden met het eindresultaat en ik heb veel nieuwe CSS-technieken geleerd tijdens het maken van de vuurwerkshow. 
+
+* Clip-path
+* -moz-element
+* Box-shadow
+* @font-face
+* Animations
+* ::before & ::after
+
