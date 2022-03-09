@@ -10,7 +10,16 @@ Ik heb besloten om huisjes te gaan maken in plaats van een brug. Deze huisjes he
 De code voor de vorm van het huisje:
 
 ```css
-clip-path: polygon(0 50%, 50% 0, 100% 50%, 100% 100%, 0 100%, 0 50%);
+main > div:nth-of-type(2) {
+  position: absolute;
+  bottom: 0;
+  left: 10vmin;
+  height: 45vmin;
+  width: 35vmin;
+  background: rgb(65, 30, 110);
+  clip-path: polygon(0 50%, 50% 0, 100% 50%, 100% 100%, 0 100%, 0 50%);
+  /* using clippath to create triangle shape for the roof of the house */
+}
 ```
 
 Op dit moment heb ik dit als output.
