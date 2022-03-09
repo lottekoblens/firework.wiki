@@ -69,4 +69,4 @@ Deze heb ik uiteindelijk gevonden en ben ik gaan gebruiken om nog een derde soor
 
 ## Oplevering
 
-De uiteindelijke vuurwerkshow is te bekijken via [hier]()
+De uiteindelijke vuurwerkshow is te bekijken via [hier](https://lottekoblens.github.io/firework/)
