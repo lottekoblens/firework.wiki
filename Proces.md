@@ -79,4 +79,8 @@ Ik ben tevreden met het eindresultaat en ik heb veel nieuwe CSS-technieken gelee
 * @font-face
 * Animations
 * ::before & ::after
-
+* Cursor (aanpassen naar afbeelding)
+* CSS selectoren
+* Filter: blur()
+* Filter: hue()
+* @media (prefers-color-scheme: light)
