@@ -84,3 +84,4 @@ Ik ben tevreden met het eindresultaat en ik heb veel nieuwe CSS-technieken gelee
 * Filter: blur()
 * Filter: hue()
 * @media (prefers-color-scheme)
+* Vmin (was nieuw voor mij, heb ik mijn show volledig responsive mee kunnen maken)
