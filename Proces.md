@@ -32,3 +32,6 @@ Ik ben nog verder gaan experimenteren met ander vuurwerk en heb hierbij radio bu
 
 Naar aanleiding van het feedback gesprek in week 3 heb ik besloten dat ik de radio buttons nog wat aantrekkelijker wil maken, door er bijvoorbeeld een bepaalde vorm van te maken. Dit wil ik gaan doen met box-shadows. Hier heb ik nog geen ervaring mee, maar het lijkt me leuk om daar iets mee te gaan maken.
 
+Het is me dan ook gelukt om uiteindelijk mijn labels als vormpjes te maken. En toen had ik nog wat tijd over, dus ben ik gaan experimenteren met een font. 
+Ik heb een font gevonden waarbij een letter een bepaalde vorm is. Het leek mij leuk om daarmee nog een ander soort vuurwerk te maken. Dat ben ik dan ook gaan doen. Ik heb nu een derde soort vuurwerk, die dus gemaakt worden met letters.
+
