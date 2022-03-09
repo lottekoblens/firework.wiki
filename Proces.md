@@ -58,5 +58,12 @@ box-shadow: -0.6em -0.5em red, -1em -1em red, -1.5em -1.5em red, -2em -2em red, 
 
 Omdat het maken van de vorm met box-shadows makkelijker was dan ik dacht, ben ik verder gaan kijken wat ik nog kon gaan toevoegen aan mijn vuurwerkshow. Ik kreeg het idee om te gaan kijken of er een font bestond die een soort van vormen heeft voor letters die lijken op vuurwerk. 
 
-Deze heb ik uiteindelijk gevonden en ben ik gaan gebruiken om nog een derde soort vuurwerk te creëren. Ik heb het font ingeladen door @font-face te gebruiken en hiermee het font toe te voegen. Hieronder kun je zien hoe het uiteindelijk is geworden. 
+Deze heb ik uiteindelijk gevonden en ben ik gaan gebruiken om nog een derde soort vuurwerk te creëren. Ik heb het font ingeladen door @font-face te gebruiken en hiermee het font toe te voegen.
+
+```css
+@font-face {
+  font-family: 'Fireworks';
+  src: url('../Shapes.otf') format('opentype');
+}
+```
 
