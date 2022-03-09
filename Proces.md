@@ -30,6 +30,8 @@ Ik ben nog verder gaan experimenteren met ander vuurwerk en heb hierbij radio bu
 
 ![Output week 3](https://github.com/lottekoblens/firework/blob/main/images/output-week3.gif)
 
+## Week 4
+
 Naar aanleiding van het feedback gesprek in week 3 heb ik besloten dat ik de radio buttons nog wat aantrekkelijker wil maken, door er bijvoorbeeld een bepaalde vorm van te maken. Dit wil ik gaan doen met box-shadows. Hier heb ik nog geen ervaring mee, maar het lijkt me leuk om daar iets mee te gaan maken.
 
 Voor het eerste label heb ik uiteindelijk box-shadows gebruikt om de vorm van het vuurwerk te creëren. Dit was uiteindelijk makkelijker dan ik van tevoren dacht en daarom ben ik verder gaan kijken wat ik nog meer kon gaan toevoegen aan mijn vuurwerkshow. Ik kreeg het idee om te gaan kijken of er een font bestond die een soort van vormen heeft voor letters die lijken op vuurwerk. 
