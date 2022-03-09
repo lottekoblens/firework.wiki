@@ -7,12 +7,24 @@ Mijn idee is om het vuurwerk vanaf een brug af te laten gaan. Waarbij de gebruik
  
 Ik heb besloten om huisjes te gaan maken in plaats van een brug. Deze huisjes heb ik gemaakt met clip-path. Door gebruik te maken van clip-path kan ik de vorm van het dak creëren. Ik vond het eerst wel lastig om te begrijpen hoe een clip-path werkt en heb veel gekeken naar hoe dit in een clip-path generator wordt gedaan en daarna ben ik er zelf mee gaan oefenen en heb ik mijn huisje kunnen creëren.
 
+De code voor de vorm van het huisje:
+
+```css
+clip-path: polygon(0 50%, 50% 0, 100% 50%, 100% 100%, 0 100%, 0 50%);
+```
+
 Op dit moment heb ik dit als output.
 
 ![Output week 2](https://github.com/lottekoblens/firework/blob/main/images/output-week2.gif)
 
 De code die daarbij hoort is [hier](https://github.com/lottekoblens/firework/tree/7e25ad32dd8fed5ba19809d0b007007ab873ff3a) te vinden.
 Ik heb deze week een huisje gemaakt met CSS en die heb ik gecloned met -moz-element. Zodat ik niet nog een keer het huisje moet creëren met CSS, maar zodat ik het ene huisje wat ik heb gemaakt als het ware kan hergebruiken.
+Om het tweede huisje te maken voeg je daar onderstaande code aan toe. Je zegt dat de achtergrond van het tweede huisje gemaakt moet worden met hetgeen van het element met het id 'house'. Deze moet zich niet repeaten, omdat je wilt dat hij op dezelfde manier gemaakt wordt als het eerte huisje. En je geeft hem een background-size van 100% 100% mee.
+
+```css
+background: -moz-element(#house) no-repeat;
+background-size: 100% 100%;
+```
 
 ## Week 3
 
