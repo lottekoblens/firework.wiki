@@ -22,6 +22,55 @@ main > div:nth-of-type(2) {
 }
 ```
 
+Verder ben ik ook mijn eerste vuurwerk gaan maken. 
+
+```css
+main > div:nth-of-type(3) {
+  position: absolute;
+  left: 60vmin;
+  top: 25vmin;
+  transform: scale(0.7);
+}
+
+div > div {
+  position: absolute;
+  width: 0.3vmin;
+  height: 10vmin;
+  transform-origin: center;
+  /* transform origin sets the origin for the transformation, so the point from witch the transformation starts */
+  overflow: hidden;
+}
+
+main > div:nth-of-type(3) > div:nth-child(1) {
+  transform: rotate(0deg) translateY(-0.9em);
+}
+/* every child has another translateY */
+
+input[type='radio']:first-of-type:checked ~ div:nth-of-type(3) > div::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: 5vmin;
+  background-color: #f5cf52;
+  animation: explosion 2.5s ease-in-out infinite;
+  animation-delay: 2.5s;
+}
+
+@keyframes explosion {
+  0% {
+    top: 100%;
+  }
+  33%,
+  100% {
+    top: -50%;
+  }
+}
+```
+
+Het vuurwerk bestaat uit een div, met daarin weer divs. Elke div in de main div is een streep van het vuurwerk. Ik maak voor mijn vuurwerk tevens gebruik van ::before, een nieuwe CSS-techniek voor mij. Op de before's zet ik dan de animatie waarmee ik het vuurwerk laat exploderen.
+
 Op dit moment heb ik dit als output.
 
 ![Output week 2](https://github.com/lottekoblens/firework/blob/main/images/output-week2.gif)
