@@ -61,7 +61,7 @@ Ik ben nog verder gaan experimenteren met ander vuurwerk en heb hierbij radio bu
 
 Naar aanleiding van het feedback gesprek in week 3 heb ik besloten dat ik de radio buttons nog wat aantrekkelijker wil maken, door er bijvoorbeeld een bepaalde vorm van te maken. Dit wil ik gaan doen met box-shadows. Hier heb ik nog geen ervaring mee, maar het lijkt me leuk om daar iets mee te gaan maken.
 
-Voor het eerste label heb ik uiteindelijk box-shadows gebruikt om de vorm van het vuurwerk te creëren. Dit was uiteindelijk makkelijker dan ik van tevoren dacht. Onderstaande code creëert de vorm van het label.
+Voor het eerste label heb ik uiteindelijk box-shadows gebruikt om de vorm van het vuurwerk te creëren. Dit was uiteindelijk minder moeilijk dan ik van tevoren dacht. Onderstaande code creëert de vorm van het label.
 
 ``` css
 box-shadow: -0.6em -0.5em red, -1em -1em red, -1.5em -1.5em red, -2em -2em red, -2.3em -2.3em red, 0em -0.5em yellow, 0.1em -1.1em yellow,
