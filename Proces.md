@@ -70,6 +70,7 @@ input[type='radio']:first-of-type:checked ~ div:nth-of-type(3) > div::before {
 ```
 
 Het vuurwerk bestaat uit een div, met daarin weer divs. Elke div in de main div is een streep van het vuurwerk. Ik maak voor mijn vuurwerk tevens gebruik van ::before, een nieuwe CSS-techniek voor mij. Op de before's zet ik dan de animatie waarmee ik het vuurwerk laat exploderen.
+Voor de animatie maak ik gebruik van een keyframe, waarmee ik de top van de divs verander en waardoor het effect van de explosie ontstaat. Verder zet ik op het vuurwerk die ook een vuurpijl heeft (een andere div met zijn eigen animatie e.d.) een animation-delay, zodat het vuurwerk pas explodeert wanneer de vuurpijl op de hoogte is van waar het vuurwerk afgaat. Zo creëer ik het vuurwerk waarbij er een vuurpijl vanaf de grond omhoog schiet en in de lucht explodeert.
 
 Op dit moment heb ik dit als output.
 
