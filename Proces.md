@@ -5,7 +5,7 @@ Mijn idee is om het vuurwerk vanaf een brug af te laten gaan. Waarbij de gebruik
 
 ## Week 2
  
-Ik heb besloten om huisjes te gaan maken in plaats van een brug. Deze huisjes heb ik gemaakt met clip-path. Door gebruik te maken van clip-path kan ik de vorm van het dak creëren. Ik vond het eerst wel lastig om te begrijpen hoe een clip-path werkt en heb veel gekeken naar hoe dit in een clip-path generator wordt gedaan en daarna ben ik er zelf mee gaan oefenen en heb ik mijn huisje kunnen creëren.
+Ik heb besloten om huisjes te gaan maken in plaats van een brug. Deze huisjes heb ik gemaakt met ```clip-path```. Door gebruik te maken van clip-path kan ik de vorm van het dak creëren. Ik vond het eerst wel lastig om te begrijpen hoe een clip-path werkt en heb veel gekeken naar hoe dit in een clip-path generator wordt gedaan en daarna ben ik er zelf mee gaan oefenen en heb ik mijn huisje kunnen creëren.
 
 De code voor de vorm van het huisje:
 
@@ -27,8 +27,8 @@ Op dit moment heb ik dit als output.
 ![Output week 2](https://github.com/lottekoblens/firework/blob/main/images/output-week2.gif)
 
 De code die daarbij hoort is [hier](https://github.com/lottekoblens/firework/tree/7e25ad32dd8fed5ba19809d0b007007ab873ff3a) te vinden.
-Ik heb deze week een huisje gemaakt met CSS en die heb ik gecloned met -moz-element. Zodat ik niet nog een keer het huisje moet creëren met CSS, maar zodat ik het ene huisje wat ik heb gemaakt als het ware kan hergebruiken.
-Om het tweede huisje te maken voeg je daar onderstaande code aan toe. Je zegt dat de achtergrond van het tweede huisje gemaakt moet worden met hetgeen van het element met het id 'house'. Deze moet zich niet repeaten, omdat je wilt dat hij op dezelfde manier gemaakt wordt als het eerte huisje. En je geeft hem een background-size van 100% 100% mee.
+Ik heb deze week een huisje gemaakt met CSS en die heb ik gecloned met ```-moz-element```. Zodat ik niet nog een keer het huisje moet creëren met CSS, maar zodat ik het ene huisje wat ik heb gemaakt als het ware kan hergebruiken.
+Om het tweede huisje te maken voeg je daar onderstaande code aan toe. Je zegt dat de achtergrond van het tweede huisje gemaakt moet worden met hetgeen van het element met het id 'house'. Deze moet zich niet repeaten, omdat je wilt dat hij op dezelfde manier gemaakt wordt als het eerste huisje. En je geeft hem een background-size van 100% 100% mee.
 
 ```css
 background: -moz-element(#house) no-repeat;
@@ -37,9 +37,15 @@ background-size: 100% 100%;
 
 ## Week 3
 
-Ik heb geprobeerd een lont te maken met behulp van een clip-path. Hij staat bij onderstaande afbeelding linksboven in de hoek. Het lukte mij niet om dit mooi te krijgen en om het responsive te maken, dus heb ik besloten me meer te focussen op het aanpassen van mijn vuurwerkshow op basis van dark en light mode. De code waarmee ik de lont heb geprobeerd te maken is [hier](https://github.com/lottekoblens/firework/tree/ea8bfd307162d1b89cb57bdf4170a9a0d01844b6) te vinden.
+Ik heb geprobeerd een lont te maken met behulp van een ```clip-path```. Hij staat bij onderstaande afbeelding linksboven in de hoek. Het lukte mij niet om dit mooi te krijgen en om het responsive te maken, dus heb ik besloten me meer te focussen op het aanpassen van mijn vuurwerkshow op basis van dark en light mode. De code waarmee ik de lont heb geprobeerd te maken is [hier](https://github.com/lottekoblens/firework/tree/ea8bfd307162d1b89cb57bdf4170a9a0d01844b6) te vinden.
 
 ![Lont](https://github.com/lottekoblens/firework/blob/main/images/lont-try.png)
+
+Om ervoor te zorgen dat de kleuren veranderen in light mode heb ik gebruik gemaakt van ```@media (prefers-color-scheme: light){}```. In light mode pas ik de kleuren van veel dingen aan: 
+* de huisjes
+* het vuurwerk 
+* de labels waarmee de vuurwerkshows gestart worden
+* de achtergrond
 
 Hierna ben ik gaan proberen om mijn vuurwerk opnieuw te maken maar dan met minder divs. Dus juist door meer gebruik te maken van ::before en ::after. Dit heb ik geprobeerd en ik heb er ook samen met Vasilis naar gekeken, maar ik kreeg het niet voor elkaar. De code ervan is [hier](https://github.com/lottekoblens/firework/tree/2cec869a8c828164d68dfbebe9c2c1c3f6f7f260) te vinden.
 
